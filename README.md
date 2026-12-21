@@ -32,4 +32,4 @@ Java 17, Spring Boot, Spring Security (USER and ADMIN roles), Spring Data JPA / 
 6. To make an admin, register a user, then run: `UPDATE users SET role='ROLE_ADMIN' WHERE email='your@email.com';`
 
 ## Author
-YOUR NAME | B.Tech IT | your@email.com
+Aayush Mali | B.Tech IT | aayushmali224@@email.com
